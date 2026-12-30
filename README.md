@@ -13,10 +13,18 @@ I like following a feature from the screen down to the database and back. On a f
 
 I worked on the Android interface, connected it to our REST API and helped implement sign-up and login. The app supports four activity types. We tested it with five people to see how easily they could use it.
 
-### Multiplayer survival game · Solo project
-**C# · Unity**
+### [Multiplayer Survival Game](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game) · Solo Project
 
-I built three game modes and added multiplayer sessions for more than ten concurrent players. My favourite problem was getting enemies to react to the player. I used finite state machines to decide what an enemy should do and A* pathfinding to work out how it should get there.
+**C# · Unity · Photon PUN · Artificial Intelligence**
+
+Independently developed a 3D multiplayer survival game featuring three game modes, real-time multiplayer networking and AI-controlled enemies.
+
+- Implemented A* pathfinding and finite state machines for enemy behaviour.
+- Developed multiplayer matchmaking and synchronised gameplay using Photon PUN.
+- Implemented procedural maze generation using recursive algorithms.
+- Documented 47 manual test cases covering gameplay and multiplayer functionality.
+
+[View Project & Screenshots →](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
 ### Air quality monitor · Team of six
 **Python · Matplotlib**
