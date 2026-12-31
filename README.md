@@ -29,6 +29,8 @@ monitor performance and manage training schedules.
 
 [Explore Repository →](https://github.com/aleena053/Comp2850-Final-Project)
 
+---
+
 ### [Multiplayer Survival Game](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
 [![Multiplayer Survival Game](multiplayer-game.png)](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
@@ -47,10 +49,14 @@ artificial intelligence and procedural generation.
 
 [View Project & Documentation →](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
+---
+
 ### Air Quality Monitor · Team of six
 **Python · Matplotlib**
 
 Our five sensors sent carbon dioxide readings to a central server. I helped test the sensors and used Python to analyse and plot 100 readings so we could compare measurements across the network.
+
+---
 
 ## Beyond The Code
 
