@@ -31,7 +31,7 @@ monitor performance and manage training schedules.
 
 ### [Multiplayer Survival Game](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
-[![Multiplayer Survival Game](multiplayer-game-modes.png)](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
+[![Multiplayer Survival Game](multiplayer-game.png)](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
 **C# · Unity · Photon PUN · Artificial Intelligence**
 
