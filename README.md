@@ -10,7 +10,7 @@ Currently seeking graduate software engineering opportunities across the UK for 
 
 ## Selected Projects
 
-### [Full-Stack Fitness Tracker](https://github.com/aleena053/Comp2850-Final-Project)
+### [Full-Stack Fitness Tracking & Training Management App](https://github.com/aleena053/Comp2850-Final-Project)
 
 [![Fitness Tracking Application](fitness-tracker.png)](https://github.com/aleena053/Comp2850-Final-Project)
 
