@@ -10,10 +10,24 @@ Currently seeking graduate software engineering opportunities across the UK for 
 
 ## Selected Projects
 
-### [Android Fitness Tracker](https://github.com/aleena053/Comp2850-Final-Project) · Team of four
-**Kotlin · Python · Flask · MySQL**
+### [Full-Stack Fitness Tracker](https://github.com/aleena053/Comp2850-Final-Project)
 
-I worked on the Android interface, connected it to our REST API and helped implement sign-up and login. The app supports four activity types. We tested it with five people to see how easily they could use it.
+[![Fitness Tracking Application](fitness-tracker.png)](https://github.com/aleena053/Comp2850-Final-Project)
+
+**Kotlin · Python · Flask · MySQL · REST APIs**
+
+Collaboratively developed an Android fitness application
+in a team of four, enabling users to track workouts,
+monitor performance and manage training schedules.
+
+- Interactive performance dashboards and data visualisation
+- Workout history and progress tracking
+- Training plans and competition scheduling
+- Group messaging and communication
+- REST API integration and user authentication
+- Usability testing with five participants
+
+[Explore Repository →](https://github.com/aleena053/Comp2850-Final-Project)
 
 ### [Multiplayer Survival Game](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game) · Solo Project
 
