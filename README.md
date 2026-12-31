@@ -29,18 +29,23 @@ monitor performance and manage training schedules.
 
 [Explore Repository →](https://github.com/aleena053/Comp2850-Final-Project)
 
-### [Multiplayer Survival Game](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game) · Solo Project
+### [Multiplayer Survival Game](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
+
+[![Multiplayer Survival Game](multiplayer-game-modes.png)](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
 **C# · Unity · Photon PUN · Artificial Intelligence**
 
-Independently developed a 3D multiplayer survival game featuring three game modes, real-time multiplayer networking and AI-controlled enemies.
+Independently developed a 3D survival game featuring three
+distinct game modes, combining multiplayer networking,
+artificial intelligence and procedural generation.
 
 - Implemented A* pathfinding and finite state machines for enemy behaviour.
-- Developed multiplayer matchmaking and synchronised gameplay using Photon PUN.
-- Implemented procedural maze generation using recursive algorithms.
-- Documented 47 manual test cases covering gameplay and multiplayer functionality.
+- Developed multiplayer matchmaking and synchronised gameplay.
+- Implemented recursive procedural maze generation.
+- Developed a computer opponent using the Minimax algorithm.
+- Documented 47 manual test cases covering gameplay functionality.
 
-[View Project & Screenshots →](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
+[View Project & Documentation →](https://github.com/ibrahimpatel4/Multiplayer-Survival-Game)
 
 ### Air Quality Monitor · Team of six
 **Python · Matplotlib**
